@@ -1,0 +1,30 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "下載"
+  },
+  "description": "仿 Microsoft Edge 下載小窗：下載清單、開啟檔案、搜尋。資料只在本機處理，不上傳。",
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "下載（Edge 風格）",
+  "permissions": [
+    "downloads",
+    "downloads.open",
+    "tabs"
+  ],
+  "version": "0.5.6",
+  "background": {
+    "service_worker": "background.js"
+  }
+}

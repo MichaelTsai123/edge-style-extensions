@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <div class="title">歷程記錄</div>
+  <div class="header-actions">
+    <button id="clearBtn" title="清除瀏覽資料" aria-label="清除瀏覽資料">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2m3 0-1 13a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1L6 7m4 4v6m4-6v6"/></svg>
+    </button>
+    <button id="menuBtn" title="更多選項" aria-label="更多選項">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg>
+    </button>
+    <button id="pinBtn" title="在側邊欄開啟" aria-label="在側邊欄開啟">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 4h6l-1 6 3 3H7l3-3-1-6zm3 9v7"/></svg>
+    </button>
+  </div>
+</header>
+<div class="search-wrap">
+  <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+  <input id="search" type="text" placeholder="搜尋 歷程記錄" autocomplete="off" spellcheck="false">
+</div>
+<nav class="tabs">
+  <button class="tab active" data-tab="all">全部</button>
+  <button class="tab" data-tab="closed">最近關閉的項目</button>
+  <button class="tab" data-tab="devices">來自其他裝置的分頁</button>
+</nav>
+<main id="list"></main>
+<div id="contextMenu" class="context-menu" hidden></div>
+<script src="popup.js"></script>
+</body>
+</html>

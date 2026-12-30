@@ -1,0 +1,28 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "歷程記錄"
+  },
+  "description": "仿 Microsoft Edge 歷程記錄小窗：搜尋、全部／最近關閉的項目／來自其他裝置的分頁。資料只在本機處理，不上傳。",
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "歷程記錄（Edge 風格）",
+  "permissions": [
+    "history",
+    "sessions",
+    "favicon",
+    "tabs"
+  ],
+  "version": "0.5.6"
+}
